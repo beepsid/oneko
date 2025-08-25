@@ -66,7 +66,7 @@ You can modify the cat's behavior by editing `oneko.js`:
 
 ## License
 
-ISC License - see LICENSE file for details
+MIT License - see LICENSE file for details
 
 ## Contributing
 
